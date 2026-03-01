@@ -1,0 +1,18 @@
+# C++ Build outputs
+build/
+*.exe
+*.o
+*.obj
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Logs and outputs
+logs/
+current_post.bmp
+processing_post.bmp
+comment_output.txt
+
+# Environment variables
+.env
